@@ -1,0 +1,2 @@
+time,ip,user,count,rule
+2026-01-15 10:01:20,192.168.1.99,demo1,5,repeated_failed_logins

@@ -1,0 +1,12 @@
+2026-01-15 10:00:00 user=demo1 ip=192.168.1.99 status=FAILED
+2026-01-15 10:00:20 user=demo1 ip=192.168.1.99 status=FAILED
+2026-01-15 10:00:40 user=demo1 ip=192.168.1.99 status=FAILED
+2026-01-15 10:01:00 user=demo1 ip=192.168.1.99 status=FAILED
+2026-01-15 10:01:20 user=demo1 ip=192.168.1.99 status=FAILED
+2026-01-15 10:01:30 user=demo2 ip=192.168.1.10 status=SUCCESS
+2026-01-15 11:00:00 user=demo3 ip=192.168.1.20 status=FAILED
+2026-01-15 11:15:00 user=demo3 ip=192.168.1.20 status=FAILED
+2026-01-15 11:30:00 user=demo3 ip=192.168.1.20 status=FAILED
+2026-01-15 11:45:00 user=demo3 ip=192.168.1.20 status=FAILED
+2026-01-15 12:00:00 user=demo3 ip=192.168.1.20 status=FAILED
+malformed example line

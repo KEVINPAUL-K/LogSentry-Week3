@@ -1,0 +1,14 @@
+🚀 Week 3 of my remote cybersecurity internship at @SkillMe is complete!
+
+For LogSentry, I added support for Linux sshd authentication logs alongside the original log format.
+
+• Parsed and validated synthetic authentication events
+• Exported repeated-failure alerts to CSV and JSON
+• Added clear handling for missing, empty and malformed files
+• Ran 8 automated tests successfully
+
+The demo uses fictional logs and flags five failures from one IP within two minutes.
+
+Project: https://github.com/KEVINPAUL-K/LogSentry-Week3
+
+#SkillMe #CybersecurityInternship #Internship #CyberSecurity #Python #BuildInPublic #TechInternship
